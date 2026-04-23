@@ -1,0 +1,158 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 20px;
+  background-color: #212121;
+  border-bottom: 1px solid #424242;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex-shrink: 0;
+}
+
+.menu-btn {
+  background: none;
+  border: none;
+  color: #f1f1f1;
+  cursor: pointer;
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: background-color 0.2s;
+}
+
+.menu-btn:hover {
+  background-color: #373737;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 20px;
+  user-select: none;
+}
+
+.logo-icon {
+  color: #ff0000;
+  font-size: 24px;
+}
+
+.logo-text {
+  color: #f1f1f1;
+}
+
+.header-center {
+  flex: 1;
+  max-width: 500px;
+  display: flex;
+  justify-content: center;
+}
+
+.search-container {
+  display: flex;
+  width: 100%;
+  border-radius: 20px;
+  overflow: hidden;
+  background-color: #424242;
+  border: 1px solid #575757;
+}
+
+.search-input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  color: #f1f1f1;
+  padding: 10px 16px;
+  outline: none;
+}
+
+.search-input::placeholder {
+  color: #aaa;
+}
+
+.search-input:focus {
+  background-color: #373737;
+}
+
+.search-btn {
+  background: transparent;
+  border: none;
+  color: #f1f1f1;
+  padding: 8px 16px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s;
+}
+
+.search-btn:hover {
+  background-color: #575757;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.header-icon-btn {
+  background: none;
+  border: none;
+  color: #f1f1f1;
+  cursor: pointer;
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: background-color 0.2s;
+}
+
+.header-icon-btn:hover {
+  background-color: #373737;
+}
+
+.user-profile {
+  background: #065fd4;
+  border: none;
+  color: #f1f1f1;
+  cursor: pointer;
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: background-color 0.2s;
+}
+
+.user-profile:hover {
+  background-color: #065fd4cc;
+}
+
+@media (max-width: 768px) {
+  .header {
+    gap: 10px;
+    padding: 8px 10px;
+  }
+
+  .header-center {
+    max-width: 300px;
+  }
+
+  .logo-text {
+    display: none;
+  }
+}
